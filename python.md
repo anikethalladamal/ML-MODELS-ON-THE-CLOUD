@@ -10,4 +10,16 @@ list in pyhton?
   *allow duplicate values
   *can store different datatypes
 
+
+  Day-2
+
+  NumPy
+ numpy stands for numerical python.
+ it is a python library used for numberical and mathematical operations.
   
+
+  important array properties
+  1. print(a.ndim)--daimention
+  2. print(a.shape)-- row,column
+  3.print(a.size)
+  4. print(a.dtype)--
